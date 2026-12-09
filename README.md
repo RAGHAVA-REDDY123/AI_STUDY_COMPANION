@@ -1,9 +1,4 @@
-# AI Study Companion – AI-Powered Learning & Growth Workspace
-
-> **Version:** 3.0 (Candidate Challenge Edition)  
-> **Target:** Production-Grade Full-Stack AI Learning Companion Prototype  
-> **Role:** Full Stack AI Engineer  
-> **Primary Evaluation Goal:** Continuous Closed Learning Loop without losing context  
+# AI Study Companion – AI-Powered Learning & Growth Workspace 
 
 The **AI Study Companion** is a persistent, contextual, and measurable learning workspace designed to help users understand, practice, measure, and continuously improve a skill or area of knowledge. 
 
