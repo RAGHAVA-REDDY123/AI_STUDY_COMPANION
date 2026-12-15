@@ -13,6 +13,7 @@
 
 ---
 
+## WATCH THE DEMO VIDEO OF THE APPLICATION : [CLICK_HERE](https://drive.google.com/file/d/1sf-_cbnv-mlz15gTbFaws9qWUKDpqKH1/view?usp=sharing)
 ## Executive Summary
 
 Most AI study tools are stateless prompt wrappers that suffer from **context loss**, **ungrounded hallucinations**, **cross-document leakage**, and **zero visibility into cost, latency, or retrieval quality**.
